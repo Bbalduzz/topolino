@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "WebFetch(domain:wiki.openstreetmap.org)",
+      "WebFetch(domain:dxf.vercel.app)",
+      "WebSearch",
+      "WebFetch(domain:opentopography.org)",
+      "WebFetch(domain:portal.opentopography.org)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
